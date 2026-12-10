@@ -31,7 +31,7 @@ Then start Claude Code and describe what you want, for example: "help me upgrade
 
 ## Why free?
 
-We sell curated Claude skill packs at [nortiq-tools.surge.sh/ai-ccskills](https://nortiq-tools.surge.sh/ai-ccskills/). The skills in this repo are original, complete and useful on their own - they are not samples, trials or cut-down versions of the paid packs. We publish them because good skills should be shared, and because it is the honest way to show how we write them.
+We sell curated Claude skill packs at [nortiqtools.github.io/ai-ccskills](https://nortiqtools.github.io/ai-ccskills/). The skills in this repo are original, complete and useful on their own - they are not samples, trials or cut-down versions of the paid packs. We publish them because good skills should be shared, and because it is the honest way to show how we write them.
 
 ## Contributing
 
