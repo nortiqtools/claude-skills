@@ -1,0 +1,15 @@
+{
+  "name": "dependency-upgrade",
+  "displayName": "Dependency Upgrade",
+  "version": "1.0.0",
+  "description": "Turns a long npm, pip or cargo outdated list into a safe, ordered upgrade plan with verification after each step, so an upgrade stops being one risky leap.",
+  "author": {
+    "name": "NortiQ Tools",
+    "url": "https://github.com/nortiqtools"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/nortiqtools/claude-skills",
+  "repository": "https://github.com/nortiqtools/claude-skills",
+  "keywords": ["dependencies", "upgrade", "npm", "pip", "cargo", "maintenance"],
+  "skills": ["./dependency-upgrade"]
+}
