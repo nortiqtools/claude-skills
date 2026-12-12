@@ -2,9 +2,16 @@
 
 Free, open-source skills for Claude Code, written and tested by the NortiQ team.
 
-Each skill is a folder with a `SKILL.md` that Claude Code picks up automatically.
+Each skill is a folder with a `SKILL.md` that Claude Code picks up automatically. This repository is also a Claude Code plugin, and a marketplace that lists it.
 
 ## Install
+
+**As a plugin, straight from this repo:**
+
+```bash
+/plugin marketplace add nortiqtools/claude-skills
+/plugin install dependency-upgrade@nortiqtools
+```
 
 **Personal (available in every project):**
 
